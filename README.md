@@ -1,5 +1,7 @@
 # eidolon
 
+[![doi](https://zenodo.org/badge/DOI/10.5281/zenodo.25855218.svg)](https://doi.org/10.5281/zenodo.25855218)
+
 [![ci](https://github.com/esnond/eidolon/actions/workflows/ci.yml/badge.svg)](https://github.com/esnond/eidolon/actions/workflows/ci.yml)
 ![язык](https://img.shields.io/badge/язык-c99%20%2B%20python-blue)
 ![лицензия](https://img.shields.io/badge/код-MIT-green)
