@@ -56,7 +56,7 @@ test-python:
 paper:
 	$(PY) tools/check_paper_claims.py
 
-check: $(BIN) | tmpdir
+check: $(BIN) data/cohort.csv | tmpdir
 	TMPDIR=$(CURDIR)/tmp_check sh tools/check_determinism.sh ./$(BIN) $(SEED) --against-published
 	TMPDIR=$(CURDIR)/tmp_check sh tools/check_g5.sh ./$(BIN) $(SEED)
 
