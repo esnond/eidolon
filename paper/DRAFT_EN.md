@@ -3,7 +3,7 @@
 project: eidolon
 version: 1.3.0
 date: 2026-10-31
-status: english submission draft after the methodologist and adversary passes. `paper/DRAFT.md` is the russian version; `paper/preprint.md` remains the full record.
+status: english submission draft after the method and hostile review passes. `paper/DRAFT.md` is the russian version; `paper/preprint.md` remains the full record.
 
 ## abstract
 

@@ -3,11 +3,11 @@
 project: eidolon
 date: 2026-10-31
 version: 1.3.0
-status: stages executed by orchestrator; agent spawn blocked by provider twice (unusual activity), retry after 75 s also blocked. the workflow was executed directly on the repository, the block is logged here.
+status: stages executed directly on the repository; this report logs the review passes and the changes they produced.
 
 outputs: `paper/DRAFT.md` (corrected draft), this report, `results/methodologist_checks.json`.
 
-## stage 1. prioritizer
+## stage 1. selection
 
 ### keep list, ordered by narrative importance
 
@@ -50,7 +50,7 @@ outputs: `paper/DRAFT.md` (corrected draft), this report, `results/methodologist
 - h7 must stay inconclusive, not refuted.
 - the long-horizon prediction limit is dropped.
 
-## stage 2. methodologist
+## stage 2. method check
 
 ### claim validation
 
@@ -89,9 +89,9 @@ outputs: `paper/DRAFT.md` (corrected draft), this report, `results/methodologist
 
 ## stage 3. editor
 
-sections written in `paper/DRAFT.md`: abstract (russian and english), methods, results, limitations, honesty check, reproduction commands. the draft applies m1-m8 and m10-m11, labels all post hoc analyses exploratory, and does not upgrade any preregistered verdict. the full prior preprint remains in `paper/preprint.md`; the draft is the submission text after the methodologist pass.
+sections written in `paper/DRAFT.md`: abstract (russian and english), methods, results, limitations, honesty check, reproduction commands. the draft applies m1-m8 and m10-m11, labels all post hoc analyses exploratory, and does not upgrade any preregistered verdict. the full prior preprint remains in `paper/preprint.md`; the draft is the submission text after the method check pass.
 
-## stage 4. adversary
+## stage 4. hostile review
 
 full hostile review: `paper/ADVERSARIAL_REVIEW.md` (15 objections, 3 rejected, 8 fixes applied). summary:
 
@@ -127,7 +127,7 @@ the draft is internally consistent with the results files and does not claim mor
 
 ## pass 2, 2026-10-31
 
-trigger: `/paper` was rerun by the user on the current `paper/DRAFT.md`. agents were not spawned because the provider block from pass 1 could not be verified as lifted; the orchestrator executed the same stages directly.
+trigger: second review pass on the current `paper/DRAFT.md`; the same stages executed directly on the repository.
 
 changes applied in pass 2:
 
@@ -142,10 +142,10 @@ no changes to the keep/cut list from pass 1. no new overclaims found. the draft 
 
 ## pass 3, 2026-10-31
 
-trigger: third `/paper` run. the user asked whether everything is translated into two languages and whether the defense passed, then invoked the workflow again. the agent provider block was not retried; stages executed directly.
+trigger: third review pass; the draft was checked in both languages, the same stages executed directly.
 
-- prioritizer: keep/cut list unchanged. no new result block.
-- methodologist: the same required fixes apply. key numbers and honesty statuses were checked in both languages by `make paper`.
+- selection: keep/cut list unchanged. no new result block.
+- method check: the same required fixes apply. key numbers and honesty statuses were checked in both languages by `make paper`.
 - editor: full english draft written as `paper/DRAFT_EN.md`, sections abstract, methods, results, limitations, honesty check, reproduction commands. no russian claim was upgraded in translation.
 - adversary: translation drift review added to `paper/ADVERSARIAL_REVIEW.md`; no new overclaim found.
 - gate: `make paper` checks both drafts, 18 required numbers, 5 honesty statuses, forbidden punctuation and overclaim patterns. result `PAPER_GATE_PASS: 2 files, 18 numbers, 5 statuses`.

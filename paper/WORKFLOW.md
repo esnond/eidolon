@@ -2,14 +2,13 @@
 
 date: 2026-10-31
 version: 1.3.0
-command: `/paper`
 
 ## стадии
 
-1. prioritizer: какие результаты идут в статью, что в supplementary. выход: keep/cut list и три headline claim.
-2. methodologist: проверка ci, effect size, n, seeds, cherry-picking, reproducibility, manifest. выход: required_fixes.
-3. editor: abstract, methods, results, limitations, reproduction commands. выход: `paper/DRAFT.md`.
-4. adversary: враждебный ревью. выход: `paper/ADVERSARIAL_REVIEW.md`.
+1. отбор: какие результаты идут в статью, что в supplementary. выход: keep/cut list и три headline claim.
+2. проверка метода: ci, effect size, n, seeds, cherry-picking, reproducibility, manifest. выход: required_fixes.
+3. текст: abstract, methods, results, limitations, reproduction commands. выход: `paper/DRAFT.md`.
+4. враждебный ревью: что сломает читатель. выход: `paper/ADVERSARIAL_REVIEW.md`.
 5. fixes: применить принятые, заполнить honesty check, обновить manifest и release после приёмки.
 
 ## файлы
@@ -55,6 +54,6 @@ make release
 
 ## статус
 
-- DRAFT: прошёл внутренний methodologist и adversary, ждёт авторского ревью.
+- DRAFT: прошёл внутренний ревью и проверку метода, ждёт авторского ревью.
 - перевод: русский и английский DRAFT готовы, английский сайт пока нет.
 - release: `eidolon-v1.3.0` остаётся последним проверенным; пересборка после приёмки DRAFT.

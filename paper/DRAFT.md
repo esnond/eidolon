@@ -3,7 +3,7 @@
 project: eidolon
 version: 1.3.0
 date: 2026-10-31
-status: submission draft after methodologist and adversary passes. `paper/preprint.md` remains the full record.
+status: submission draft after the method and hostile review passes. `paper/preprint.md` remains the full record.
 
 ## аннотация
 

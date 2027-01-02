@@ -57,7 +57,7 @@ none of these is hidden in the draft. the author must decide whether to submit a
 
 ## pass 2 note, 2026-10-31
 
-re-reviewed `paper/DRAFT.md` after the second `/paper` run. changes checked: h5 post hoc power 0.354 and mde dz 0.285, h4 per-model bootstrap ci, g5 seed2, confirmatory versus exploratory table, main cohort wording, chance row and table captions.
+re-reviewed `paper/DRAFT.md` after the second review pass. changes checked: h5 post hoc power 0.354 and mde dz 0.285, h4 per-model bootstrap ci, g5 seed2, confirmatory versus exploratory table, main cohort wording, chance row and table captions.
 
 no new overclaim found. the underpowered h5 and the weak h4 are now explicit, g5 residual 15x chance is explicit, and the exploratory labels travel with every post hoc block. residual risks are unchanged: synthetic data, g3 construct, g5 determinism versus quantization, mask scalar concentration, partial seed coverage, no public doi and no external preregistration.
 
