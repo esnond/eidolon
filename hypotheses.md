@@ -2,7 +2,7 @@
 
 registered_at: 2026-10-30T16:39:05Z
 status: frozen before cohort generation
-author: orchestrator, project eidolon
+author: eidolon project
 
 ## 1. дизайн и конфликт протокола
 
